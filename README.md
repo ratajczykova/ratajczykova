@@ -1,23 +1,4 @@
-<h1 align="center">🛰️ System.identity(Emna_Badri)</h1>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Focus-Mechatronics_Engineering-blue?style=for-the-badge&logo=mechanicalengineering" />
-  <img src="https://img.shields.io/badge/Status-Active_R%26D-success?style=for-the-badge&logo=gitbook" />
-  <img src="https://img.shields.io/badge/Location-Ostrava_|_Nabeul-orange?style=for-the-badge&logo=googlemaps" />
-</p>
-
----
-
-### 🖥️ Initialization
-```yaml
-node_identity:
-  profile: Mechatronics Engineering Student
-  specialization: [ Mechanical Design, Embedded Systems, Machine Learning ]
-  current_node: VSB - Technical University of Ostrava (Exchange Semester)
-  engineering_ethusiaism_uptime: 2024 - Present
-  core_objective: Bridging the gap between hardware precision and intelligent control.
-```
----
 **🛠️ CAD & Mechanical Design**
 
 - SolidWorks: 3D Modeling, Complex Assemblies, Technical Drawings, Motion Study.
